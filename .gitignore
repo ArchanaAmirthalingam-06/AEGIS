@@ -1,0 +1,28 @@
+# Python environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# SQLite runtime databases
+04_AI_Engine_Python/database/*.db
+04_AI_Engine_Python/external_simulator/*.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
